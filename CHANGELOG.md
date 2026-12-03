@@ -6,7 +6,7 @@
 
 ---
 
-## 2.16.0 — готовится к публикации
+## 2.16.0 — опубликована 03.12.2026
 
 `versionCode` 31 · [релиз на GitHub](https://github.com/baslie/negolosom-releases/releases/tag/v2.16.0)
 

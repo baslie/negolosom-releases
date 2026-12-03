@@ -20,7 +20,7 @@
 | | |
 |---|---|
 | Версия | **2.16.0** (`versionCode` 31) |
-| В RuStore | готовится к публикации |
+| В RuStore | опубликована 03.12.2026 |
 | Файл | [negolosom-2.16.0-31-release.apk](https://github.com/baslie/negolosom-releases/releases/download/v2.16.0/negolosom-2.16.0-31-release.apk) · 51,8 МБ |
 | SHA-256 | `480e8f51c8f106417ab2855330047fe86ce047edbb9b4c3da3af5bcc6b8b696f` |
 
@@ -179,7 +179,7 @@ GigaAM v4 — 231 МБ, Whisper small — 358 МБ. Обе не обязател
 
 | Версия | RuStore | APK здесь |
 |--------|---------|-----------|
-| **2.16.0** | текст согласован | [скачать](https://github.com/baslie/negolosom-releases/releases/tag/v2.16.0) |
+| **2.16.0** | опубликована 03.12.2026 | [скачать](https://github.com/baslie/negolosom-releases/releases/tag/v2.16.0) |
 | 2.15.0 | опубликована 28.11.2026 | [скачать](https://github.com/baslie/negolosom-releases/releases/tag/v2.15.0) |
 | 2.14.0 | опубликована 22.11.2026 | [скачать](https://github.com/baslie/negolosom-releases/releases/tag/v2.14.0) |
 | 2.13.2 | опубликована 31.10.2026 | [скачать](https://github.com/baslie/negolosom-releases/releases/tag/v2.13.2) |
